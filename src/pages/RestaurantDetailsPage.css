@@ -1,0 +1,47 @@
+.restaurant-details-page {
+  padding: 2rem 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.restaurant-header {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.restaurant-header-image {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.restaurant-info h1 {
+  margin: 0 0 0.5rem 0;
+}
+
+.restaurant-info p {
+  margin: 0 0 0.5rem 0;
+  color: #666;
+}
+
+.menu h2 {
+  margin-bottom: 1rem;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.loading, .error {
+  text-align: center;
+  padding: 2rem;
+  font-size: 1.2rem;
+}
